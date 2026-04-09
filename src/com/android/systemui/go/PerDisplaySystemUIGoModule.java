@@ -16,11 +16,16 @@
 
 package com.android.systemui.go;
 
+import com.android.systemui.decor.dagger.PerDisplaySystemDecorationsReferenceModule;
 import com.android.systemui.statusbar.phone.dagger.PerDisplayStatusBarReferenceModule;
 
 import dagger.Module;
 
 /** Module providing SystemUIGo specific dependencies that should be per-display. */
-@Module(includes = PerDisplayStatusBarReferenceModule.class)
+@Module(
+        includes = {
+            PerDisplayStatusBarReferenceModule.class,
+            PerDisplaySystemDecorationsReferenceModule.class
+        })
 interface PerDisplaySystemUIGoModule {
 }
