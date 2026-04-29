@@ -30,6 +30,7 @@ import com.android.systemui.accessibility.data.repository.AccessibilityRepositor
 import com.android.systemui.apps.data.AppsDataModule;
 import com.android.systemui.battery.BatterySaverModule;
 import com.android.systemui.biometrics.dagger.BiometricsModule;
+import com.android.systemui.brightness.dialog.dagger.BrightnessDialogModule;
 import com.android.systemui.clipboardoverlay.dagger.ClipboardOverlayOverrideModule;
 import com.android.systemui.communal.posturing.dagger.NoopPosturingModule;
 import com.android.systemui.dagger.GlobalRootComponent;
@@ -112,6 +113,7 @@ import javax.inject.Provider;
         AppsDataModule.class,
         BatterySaverModule.class,
         BiometricsModule.class,
+        BrightnessDialogModule.class,
         ClipboardOverlayOverrideModule.class,
         ConnectingDisplayViewModel.StartableModule.class,
         ImeSwitcherMenuModule.class,
