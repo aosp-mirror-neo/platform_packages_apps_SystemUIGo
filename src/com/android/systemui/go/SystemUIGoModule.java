@@ -89,6 +89,7 @@ import com.android.systemui.statusbar.policy.IndividualSensorPrivacyControllerIm
 import com.android.systemui.statusbar.policy.SensorPrivacyController;
 import com.android.systemui.statusbar.policy.SensorPrivacyControllerImpl;
 import com.android.systemui.statusbar.policy.dagger.SmartRepliesInflationModule;
+import com.android.systemui.statusbar.quickactions.av.data.QuickActionsAvDataModule;
 import com.android.systemui.toast.ToastModule;
 import com.android.systemui.unfold.SysUIUnfoldStartableModule;
 import com.android.systemui.volume.dagger.VolumeModule;
@@ -134,6 +135,7 @@ import javax.inject.Provider;
         PowerModule.class,
         QSFragmentStartableModule.class,
         QSModule.class,
+        QuickActionsAvDataModule.class,
         RecentsModule.class,
         ReferenceNotificationsModule.class,
         ReferenceScreenshotModule.class,
