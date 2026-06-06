@@ -16,6 +16,7 @@
 
 package com.android.systemui.go;
 
+import com.android.systemui.bundle.phone.PodModulePhone;
 import com.android.systemui.dagger.DefaultActivityBinder;
 import com.android.systemui.dagger.DefaultBroadcastReceiverBinder;
 import com.android.systemui.dagger.DefaultServiceBinder;
@@ -25,8 +26,8 @@ import com.android.systemui.dagger.SysUISingleton;
 import com.android.systemui.dagger.SystemUIModule;
 import com.android.systemui.keyguard.dagger.KeyguardModule;
 import com.android.systemui.keyguard.CustomizationProvider;
+import com.android.systemui.notifications.intelligence.rules.ui.NotificationRulesDefaultModule;
 import com.android.systemui.recents.RecentsModule;
-import com.android.systemui.rotationlock.DeviceStateAutoRotateModule;
 import com.android.systemui.scene.SceneContainerFrameworkModule;
 import com.android.systemui.statusbar.dagger.CentralSurfacesModule;
 import com.android.systemui.statusbar.NotificationInsetsModule;
@@ -41,16 +42,17 @@ import dagger.Subcomponent;
 @Subcomponent(modules = {
         DependencyProvider.class,
         SystemUIModule.class,
+        PodModulePhone.class,
         DefaultActivityBinder.class,
         DefaultBroadcastReceiverBinder.class,
         DefaultServiceBinder.class,
-        DeviceStateAutoRotateModule.class,
         SystemUIGoCoreStartableModule.class,
         KeyguardModule.class,
         RecentsModule.class,
         SceneContainerFrameworkModule.class,
         CentralSurfacesModule.class,
         NotificationInsetsModule.class,
+        NotificationRulesDefaultModule.class,
         QsFrameTranslateModule.class,
         SystemUIGoModule.class})
 public interface SystemUIGoComponent extends SysUIComponent {

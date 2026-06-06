@@ -18,6 +18,7 @@ package com.android.systemui.go;
 
 import com.android.systemui.dagger.GlobalModule;
 import com.android.systemui.dagger.GlobalRootComponent;
+import com.android.wm.shell.dagger.WMComponent;
 
 import javax.inject.Singleton;
 
@@ -36,6 +37,9 @@ public interface SystemUIGoGlobalRootComponent extends GlobalRootComponent {
     interface Builder extends GlobalRootComponent.Builder {
         SystemUIGoGlobalRootComponent build();
     }
+
+    @Override
+    WMComponent.Builder getWMComponentBuilder();
 
     /**
      * Builder method for the Android Go System UI subcomponent.
