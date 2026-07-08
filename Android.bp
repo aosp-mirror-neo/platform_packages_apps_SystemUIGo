@@ -31,10 +31,12 @@ android_library {
         "-Adagger.useBindingGraphFix=ENABLED",
     ],
     static_libs: [
-        "SystemUI-application",
         "SystemUI-core",
         "SystemUIPluginLib",
         "SystemUISharedLib",
+        "com.android.systemui.bundle.core_dagger",
+        "com.android.systemui.bundle.phone_dagger",
+        "com.android.systemui.notifications.intelligence.rules.ui_dagger",
     ],
     manifest: "AndroidManifest.xml",
     plugins: ["dagger2-compiler"],
