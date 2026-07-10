@@ -24,6 +24,7 @@ import android.hardware.SensorPrivacyManager;
 
 import com.android.keyguard.KeyguardViewController;
 import com.android.systemui.ScreenDecorationsModule;
+import com.android.systemui.selectiontoolbar.dagger.SelectionToolbarModule;
 import com.android.systemui.accessibility.AccessibilityModule;
 import com.android.systemui.accessibility.SystemActionsModule;
 import com.android.systemui.accessibility.data.repository.AccessibilityRepositoryModule;
@@ -141,6 +142,7 @@ import javax.inject.Provider;
         ReferenceScreenshotModule.class,
         RotationLockModule.class,
         ScreenDecorationsModule.class,
+        SelectionToolbarModule.class,
         ShadeModule.class,
         SmartRepliesInflationModule.class,
         StatusBarPhoneModule.class,
