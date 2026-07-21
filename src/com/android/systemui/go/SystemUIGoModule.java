@@ -62,6 +62,7 @@ import com.android.systemui.plugins.qs.QSFactory;
 import com.android.systemui.power.dagger.PowerModule;
 import com.android.systemui.qs.QSFragmentStartableModule;
 import com.android.systemui.qs.dagger.QSModule;
+import com.android.systemui.qs.pipeline.dagger.QSPipelineStartableModule;
 import com.android.systemui.qs.tileimpl.QSFactoryImpl;
 import com.android.systemui.recents.Recents;
 import com.android.systemui.recents.RecentsImplementation;
@@ -136,6 +137,7 @@ import javax.inject.Provider;
         PowerModule.class,
         QSFragmentStartableModule.class,
         QSModule.class,
+        QSPipelineStartableModule.class,
         QuickActionsAvDataModule.class,
         RecentsModule.class,
         ReferenceNotificationsModule.class,
