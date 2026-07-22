@@ -20,7 +20,8 @@ import android.annotation.NonNull;
 
 import com.android.systemui.display.dagger.PerDisplaySystemUIModule;
 import com.android.systemui.display.dagger.SystemUIDisplaySubcomponent;
-import com.android.systemui.display.dagger.SystemUIDisplaySubcomponent.PerDisplaySingleton;
+import com.android.systemui.display.dagger.DisplayId;
+import com.android.systemui.display.dagger.PerDisplaySingleton;
 import com.android.systemui.display.dagger.ReferenceSysUIDisplaySubcomponent;
 
 import dagger.BindsInstance;
@@ -36,7 +37,7 @@ import dagger.Subcomponent;
 @Subcomponent(
         modules = {
                 PerDisplaySystemUIModule.class,
-                PerDisplaySystemUIGoModule.class,
+                PerDisplaySystemUIGoModule.class
         })
 public interface SystemUIGoDisplaySubcomponent extends ReferenceSysUIDisplaySubcomponent {
 
