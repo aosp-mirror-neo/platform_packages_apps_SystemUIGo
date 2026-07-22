@@ -17,6 +17,7 @@
 package com.android.systemui.go;
 
 import com.android.systemui.bundle.core.PodModuleCore;
+import com.android.systemui.bundle.legacy.PodModuleLegacy;
 import com.android.systemui.bundle.phone.PodModulePhone;
 import com.android.systemui.dagger.DefaultActivityBinder;
 import com.android.systemui.dagger.DefaultBroadcastReceiverBinder;
@@ -43,6 +44,7 @@ import dagger.Subcomponent;
         DependencyProvider.class,
         SystemUIModule.class,
         PodModuleCore.class,
+        PodModuleLegacy.class,
         PodModulePhone.class,
         PodModulePhoneGo.class,
         DefaultActivityBinder.class,
