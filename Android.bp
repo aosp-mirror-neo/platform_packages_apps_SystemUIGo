@@ -35,6 +35,7 @@ android_library {
         "SystemUIPluginLib",
         "SystemUISharedLib",
         "com.android.systemui.bundle.core_dagger",
+        "com.android.systemui.bundle.legacy_dagger",
         "com.android.systemui.bundle.phone_dagger",
         "com.android.systemui.notifications.intelligence.rules.ui_dagger",
     ],
