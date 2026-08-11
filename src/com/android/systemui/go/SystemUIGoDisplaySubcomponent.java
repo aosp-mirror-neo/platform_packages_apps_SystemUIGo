@@ -19,11 +19,12 @@ package com.android.systemui.go;
 import android.annotation.NonNull;
 
 import com.android.systemui.bundle.core.PerDisplayPodModuleCore;
-import com.android.systemui.display.dagger.PerDisplaySystemUIModule;
-import com.android.systemui.display.dagger.SystemUIDisplaySubcomponent;
+import com.android.systemui.bundle.phone.PerDisplayPodModulePhone;
 import com.android.systemui.display.dagger.DisplayId;
 import com.android.systemui.display.dagger.PerDisplaySingleton;
+import com.android.systemui.display.dagger.PerDisplaySystemUIModule;
 import com.android.systemui.display.dagger.ReferenceSysUIDisplaySubcomponent;
+import com.android.systemui.display.dagger.SystemUIDisplaySubcomponent;
 
 import dagger.BindsInstance;
 import dagger.Subcomponent;
@@ -39,7 +40,8 @@ import dagger.Subcomponent;
         modules = {
                 PerDisplaySystemUIModule.class,
                 PerDisplaySystemUIGoModule.class,
-                PerDisplayPodModuleCore.class
+                PerDisplayPodModuleCore.class,
+                PerDisplayPodModulePhone.class,
         })
 public interface SystemUIGoDisplaySubcomponent extends ReferenceSysUIDisplaySubcomponent {
 
