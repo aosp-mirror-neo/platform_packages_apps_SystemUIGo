@@ -48,6 +48,7 @@ import com.android.systemui.dreams.suppression.dagger.NoOpActivityRecognitionMod
 import com.android.systemui.inputmethod.ImeSwitcherMenuModule;
 import com.android.systemui.lowlight.dagger.NoopAmbientLightModeMonitorModule;
 import com.android.systemui.emergency.EmergencyGestureModule;
+import com.android.systemui.keyguard.dagger.StandardLockscreenStartableModule;
 import com.android.systemui.keyguard.ui.view.layout.blueprints.KeyguardBlueprintModule;
 import com.android.systemui.keyguard.ui.view.layout.sections.KeyguardSectionsModule;
 import com.android.systemui.media.dagger.MediaModule;
@@ -147,6 +148,7 @@ import javax.inject.Provider;
         SelectionToolbarModule.class,
         ShadeModule.class,
         SmartRepliesInflationModule.class,
+        StandardLockscreenStartableModule.class,
         StatusBarPhoneModule.class,
         StartCentralSurfacesModule.class,
         SystemActionsModule.class,
